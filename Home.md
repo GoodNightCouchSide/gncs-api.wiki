@@ -1,4 +1,4 @@
 # Home
 
-* [How to work together]()
+* [How to work together](https://github.com/GoodNightCouchSide/gncs-api/wiki/How-to-work-together)
 * [AdonisJS tips]()
