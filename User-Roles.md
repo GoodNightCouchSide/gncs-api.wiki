@@ -1,0 +1,35 @@
+# User Roles
+
+- [admin](#admin)
+- [moderator](#moderator)
+- [user](#user)
+- [guest](#guest)
+
+Authorization for ...    | guest | user | moderator | admin
+------------------------ | ----- | ---- | --------- | -----
+create an [None public Event](#Non_List_Event) with confirmation of a Captcha procedure | ✅ | - | - | - 
+create an [None public Event](#Non_List_Event) | ❌ | ✅ | - | - 
+create/update an event | ❌ | ❌ | ✅ | ✅
+publish an [None public Event](#Non_List_Event) | ❌ | ❌ | ✅ | ✅
+create/update a venue | ❌ | ❌ | ✅ | ✅
+delte a venue | ❌ | ❌ | ❌ | ✅
+see all registered users | ❌ | ❌ | ❌ | ✅
+
+## admin
+Can see, edit and delete everything
+
+## moderator
+It is allowed to create new events and publish events.
+
+## user
+Create unlisted events and edit self-created events
+(if this event has already been published and the user makes a change, this must be checked beforehand)
+
+## guest
+has the same rights as the user, but has to do a no bot check when filling in a form
+
+## Description
+
+### None public Event
+The events are stored in the database, but are not public and must be checked beforehand by a moderator or admin.
+
