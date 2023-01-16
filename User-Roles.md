@@ -19,7 +19,7 @@ see all registered users | ❌ | ❌ | ❌ | ✅
 Can see, edit and delete everything
 
 ## moderator
-It is allowed to create new events and publish events.
+It is allowed to **create** new events and **publish** events.
 
 ## user
 Create unlisted events and edit self-created events
