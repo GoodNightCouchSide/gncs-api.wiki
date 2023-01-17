@@ -7,12 +7,17 @@
 
 Authorization for ...    | guest | user | moderator | admin
 ------------------------ | ----- | ---- | --------- | -----
+**EVENT** | | | | 
 create an [None public Event](#Non_List_Event) with confirmation of a Captcha procedure | ✅ | - | - | - 
 create an [None public Event](#Non_List_Event) | ❌ | ✅ | - | - 
 create/update an event | ❌ | ❌ | ✅ | ✅
 publish an [None public Event](#Non_List_Event) | ❌ | ❌ | ✅ | ✅
-create/update a venue | ❌ | ❌ | ✅ | ✅
-delte a venue | ❌ | ❌ | ❌ | ✅
+**VENUE** | | | |
+Read | | | |
+Create | ❌ | ❌ | ✅ | ✅
+Update | ❌ | ❌ | ✅ | ✅
+delete a venue | ❌ | ❌ | ❌ | ✅
+**USERS** | | | |
 see all registered users | ❌ | ❌ | ❌ | ✅
 
 ## admin
