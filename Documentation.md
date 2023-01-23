@@ -35,8 +35,18 @@ Non-public events are stored in the database, but are not public and must be che
 
 ---
 # Database Models
+## User
+value           | type     | required         | refers to 
+--------------- | -------- | ---------------- | --------- 
+id              | uuid     | :heavy_check_mark: | 
+email           | string   | :heavy_check_mark: |   
+password        | string   | :heavy_check_mark: | 
+rememberMeToken | string   |                    |
+createdAt       | dateTime |                    |
+updatedAt       | dateTime |                    |
+
 ## Venue
-values      | type     | required           | refers to 
+value       | type     | required           | refers to 
 ----------- | -------- | ------------------ | --------- 
 id          | uuid     | :heavy_check_mark: | 
 name        | string   | :heavy_check_mark: |   
