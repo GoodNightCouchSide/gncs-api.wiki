@@ -59,3 +59,18 @@ url         | string   |                    |
 createdAt   | dateTime |                    |
 updatedAt   | dateTime |                    |
  
+## Event
+value              | type     | required           | refers to 
+------------------ | -------- | ------------------ | --------- 
+id                 | uuid     | :heavy_check_mark: | 
+title              | string   | :heavy_check_mark: |   
+description        | string   |                    | 
+cover              | attatc   |                    |
+prePayment         | string   |                    |
+boxOffice          | string   |                    |
+venueId            | string   |                    | venue (hasOne)
+alternativeAddress | string   |                    |
+creatorEmail       | string   |                    | user (hasOne)
+links              | string   |                    |
+createdAt          | dateTime |                    |
+updatedAt          | dateTime |                    |
