@@ -1,24 +1,4 @@
 ## User Roles
-- [admin](#admin)
-- [moderator](#moderator)
-- [user](#user)
-- [guest](#guest)
-
-Authorization for ...    | guest | user | moderator | admin
------------------------- | ----- | ---- | --------- | -----
-**EVENT**                |       |      |           | 
-create an [None public Event](#Non_List_Event) with confirmation of a Captcha procedure | ✅ | - | - | - 
-create an [None public Event](#Non_List_Event) | ❌ | ✅ | - | - 
-create/update an event | ❌ | ❌ | ✅ | ✅
-publish an [None public Event](#Non_List_Event) | ❌ | ❌ | ✅ | ✅
-**VENUE** | | | |
-Read | | | |
-Create | ❌ | ❌ | ✅ | ✅
-Update | ❌ | ❌ | ✅ | ✅
-delete a venue | ❌ | ❌ | ❌ | ✅
-**USERS** | | | |
-see all registered users | ❌ | ❌ | ❌ | ✅
-
 ### admin
 Can see, edit and delete everything
 
@@ -30,20 +10,24 @@ Create unlisted events and edit self-created events
 (if this event has already been published and the user makes a change, this must be checked beforehand)
 
 ### guest
-has the same rights as the user, but has to do a no bot check when filling in a form.
+has the same rights as the user, but has to do a no-bot check when filling in a form.
 Non-public events are stored in the database, but are not public and must be checked beforehand by a moderator or admin.
 
 ---
 # Database Models
 ## User
-value           | type     | required         | refers to 
---------------- | -------- | ---------------- | --------- 
+value           | type     | required           | refers to 
+--------------- | -------- | ------------------ | --------- 
 id              | uuid     | :heavy_check_mark: | 
 email           | string   | :heavy_check_mark: |   
 password        | string   | :heavy_check_mark: | 
 rememberMeToken | string   |                    |
 createdAt       | dateTime |                    |
 updatedAt       | dateTime |                    |
+
+Permission for ...       | guest | user | moderator | admin
+------------------------ | ----- | ---- | --------- | -----
+see all registered users | :x:   | :x:  | :x:       | ✅
 
 ## Venue
 value       | type     | required           | refers to 
@@ -58,6 +42,14 @@ city        | string   |                    |
 url         | string   |                    |
 createdAt   | dateTime |                    |
 updatedAt   | dateTime |                    |
+
+### Permissions
+permission for | guest  | user | moderator | admin
+-------------- | ------ | ---- | --------- | -----
+Read           |        |      |           |
+Create         | :x:    | :x:  | ✅        | ✅
+Update         | :x:    | :x:  | ✅        | ✅
+Delete         | :x:    | :x:  | :x:       | ✅
  
 ## Event
 value              | type     | required           | refers to 
@@ -74,3 +66,17 @@ creatorEmail       | string   |                    | user (hasOne)
 links              | string   |                    |
 createdAt          | dateTime |                    |
 updatedAt          | dateTime |                    |
+
+### Permissions
+permission for              | guest | user    | moderator | admin
+--------------------------- | ----- | ------- | --------- | -----
+**Non-public event**        | | | |
+Create with Captcha procedure | ✅   | :x:    | :x:       | :x: 
+Create                      | :x:    | ✅     | :x:       | :x: 
+Publish                     | :x:    | :x:    | ✅        | ✅
+Delete                      |  ?     | ?      | ?         | ?
+**public event**            | | | |
+read all                    | :x:    | :x:    | ✅        | ✅
+create                      | :x:    | :x:    | ✅        | ✅
+update                      | :x:    | :x:    | ✅        | ✅
+delete                      | :x:    | :x:    | ✅        | ✅
