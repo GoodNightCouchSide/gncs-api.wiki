@@ -1,4 +1,4 @@
-# User Roles
+## User Roles
 
 - [admin](#admin)
 - [moderator](#moderator)
@@ -23,18 +23,32 @@ see all registered users | ❌ | ❌ | ❌ | ✅
 ## admin
 Can see, edit and delete everything
 
-## moderator
+### moderator
 It is allowed to **create** new events and **publish** events.
 
-## user
+### user
 Create unlisted events and edit self-created events
 (if this event has already been published and the user makes a change, this must be checked beforehand)
 
-## guest
+### guest
 has the same rights as the user, but has to do a no bot check when filling in a form
 
-## Description
+### Description
 
-### None public Event
+#### None public Event
 The events are stored in the database, but are not public and must be checked beforehand by a moderator or admin.
 
+## Venue
+values      | type     | required           | refers to 
+----------- | -------- | ------------------ | --------- 
+id          | uuid     | :heavy_check_mark: | 
+name        | string   | :heavy_check_mark: |   
+description | string   |                    | 
+street      | string   |                    |
+streetNumber| string   |                    |
+postCode    | string   |                    |
+city        | string   |                    |
+url         | string   |                    |
+createdAt   | dateTime |                    |
+updatedAt   | dateTime |                    |
+ 
