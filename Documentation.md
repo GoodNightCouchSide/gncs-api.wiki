@@ -27,7 +27,7 @@ updatedAt       | dateTime |                    |
 
 Permission for ...       | guest | user | moderator | admin
 ------------------------ | ----- | ---- | --------- | -----
-see all registered users | :x:   | :x:  | :x:       | ✅
+see all registered users | :x:   | :x:  | :x:       | :heavy_check_mark:
 
 ## Venue
 value       | type     | required           | refers to 
@@ -47,9 +47,9 @@ updatedAt   | dateTime |                    |
 permission for | guest  | user | moderator | admin
 -------------- | ------ | ---- | --------- | -----
 Read           |        |      |           |
-Create         | :x:    | :x:  | ✅        | ✅
-Update         | :x:    | :x:  | ✅        | ✅
-Delete         | :x:    | :x:  | :x:       | ✅
+Create         | :x:    | :x:  | :heavy_check_mark:        | :heavy_check_mark:
+Update         | :x:    | :x:  | :heavy_check_mark:       | :heavy_check_mark:
+Delete         | :x:    | :x:  | :x:       | :heavy_check_mark:
  
 ## Event
 value              | type     | required           | refers to 
