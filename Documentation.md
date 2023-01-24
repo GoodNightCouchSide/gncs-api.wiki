@@ -76,7 +76,7 @@ Create                      | :x:    | ✅     | :x:       | :x:
 Publish                     | :x:    | :x:    | ✅        | ✅
 Delete                      |  ?     | ?      | ?         | ?
 **public event**            | | | |
-read all                    | :x:    | :x:    | ✅        | ✅
+read all                    | ✅    | ✅    | ✅        | ✅
 create                      | :x:    | :x:    | ✅        | ✅
 update                      | :x:    | :x:    | ✅        | ✅
 delete                      | :x:    | :x:    | ✅        | ✅
