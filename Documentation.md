@@ -35,10 +35,10 @@ value       | type     | required           | refers to
 id          | uuid     | :heavy_check_mark: | 
 name        | string   | :heavy_check_mark: |   
 description | string   |                    | 
-street      | string   |                    |
-streetNumber| string   |                    |
-postCode    | string   |                    |
-city        | string   |                    |
+street      | string   | :heavy_check_mark: |
+streetNumber| string   | :heavy_check_mark: |
+postCode    | string   | :heavy_check_mark: |
+city        | string   | :heavy_check_mark: |
 url         | string   |                    |
 createdAt   | dateTime |                    |
 updatedAt   | dateTime |                    |
