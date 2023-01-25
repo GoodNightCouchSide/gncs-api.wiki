@@ -55,12 +55,12 @@ createdAt   | dateTime |                    |
 updatedAt   | dateTime |                    |
 
 ### Permissions
-permission for | guest  | user | moderator | admin
--------------- | ------ | ---- | --------- | -----
-Read           |        |      |           |
-Create         | :x:    | :x:  | :heavy_check_mark:        | :heavy_check_mark:
-Update         | :x:    | :x:  | :heavy_check_mark:       | :heavy_check_mark:
-Delete         | :x:    | :x:  | :x:       | :heavy_check_mark:
+permission for | guest            | user             | moderator         | admin
+-------------- | ---------------- | ---------------- | ----------------- | -----
+Read           |:heavy_check_mark:|:heavy_check_mark:| :heavy_check_mark:| :heavy_check_mark:
+Create         | :x:              | :x:              | :heavy_check_mark:| :heavy_check_mark:
+Update         | :x:              | :x:              | :heavy_check_mark:| :heavy_check_mark:
+Delete         | :x:              | :x:              | :heavy_check_mark:| :heavy_check_mark:
  
 ## Event
 value              | type     | required           | refers to 
@@ -68,10 +68,13 @@ value              | type     | required           | refers to
 id                 | uuid     | :heavy_check_mark: | 
 title              | string   | :heavy_check_mark: |   
 description        | string   |                    | 
+headliner          | uuid     | :heavy_check_mark: | Artist (hasOne) 
+support            | uuid     |                    | Artist (manyToMany)?
+date               | dateTime | :heavy_check_mark: | 
 cover              | attatc   |                    |
 prePayment         | string   |                    |
 boxOffice          | string   |                    |
-venueId            | string   |                    | venue (hasOne)
+venueId            | uuid     |                    | venue (hasOne)
 alternativeAddress | string   |                    |
 creatorEmail       | string   |                    | user (hasOne)
 links              | string   |                    |
@@ -82,12 +85,14 @@ updatedAt          | dateTime |                    |
 permission for              | guest | user    | moderator | admin
 --------------------------- | ----- | ------- | --------- | -----
 **Non-public event**        | | | |
-Create with Captcha procedure | ✅   | :x:    | :x:       | :x: 
+Create with Captcha procedure| ✅    | :x:    | :x:       | :x: 
 Create                      | :x:    | ✅     | :x:       | :x: 
-Publish                     | :x:    | :x:    | ✅        | ✅
-Delete                      |  ?     | ?      | ?         | ?
+Update created event        |  ✅    | ✅     | :x:       | :x: 
+Update/Publish              | :x:    | :x:    | ✅        | ✅
+Delete                      | :x:    | :x:   |   ✅       | ✅
+Delete created event        |  ✅    | ✅     | ✅         |✅
 **public event**            | | | |
-read all                    | ✅    | ✅    | ✅        | ✅
+read all                    | ✅     | ✅      | ✅        | ✅
 create                      | :x:    | :x:    | ✅        | ✅
 update                      | :x:    | :x:    | ✅        | ✅
 delete                      | :x:    | :x:    | ✅        | ✅
