@@ -50,6 +50,7 @@ streetNumber| string   | :heavy_check_mark: |
 postCode    | string   | :heavy_check_mark: |
 city        | string   | :heavy_check_mark: |
 url         | string   |                    |
+capacity    | number   |                    |
 createdAt   | dateTime |                    |
 updatedAt   | dateTime |                    |
 
