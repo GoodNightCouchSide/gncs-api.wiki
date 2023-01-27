@@ -96,3 +96,17 @@ read all                    | ✅     | ✅      | ✅        | ✅
 create                      | :x:    | :x:    | ✅        | ✅
 update                      | :x:    | :x:    | ✅        | ✅
 delete                      | :x:    | :x:    | ✅        | ✅
+
+## Artist
+value       | type     | required           | refers to 
+----------- | -------- | ------------------ | --------- 
+id          | uuid     | :heavy_check_mark: | 
+name        | string   | :heavy_check_mark: |   
+description | string   |                    | 
+genre       | string   | :heavy_check_mark: |
+links       | string   |                    |
+logo        | attatc   |                    |
+members     | string   |                    |
+musicLabel  | string   |                    |
+createdAt   | dateTime |                    |
+updatedAt   | dateTime |                    |
