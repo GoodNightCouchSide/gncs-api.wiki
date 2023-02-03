@@ -110,3 +110,10 @@ members     | string   |                    |
 musicLabel  | string   |                    |
 createdAt   | dateTime |                    |
 updatedAt   | dateTime |                    |
+### Permissions
+permission for              | guest | user    | moderator | admin
+--------------------------- | ----- | ------- | --------- | -----
+read all                    | ✅     | ✅      | ✅        | ✅
+create                      | :x:    | :x:    | ✅        | ✅
+update                      | :x:    | :x:    | ✅        | ✅
+delete                      | :x:    | :x:    | ✅        | ✅
