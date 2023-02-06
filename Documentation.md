@@ -103,13 +103,14 @@ value       | type     | required           | refers to
 id          | uuid     | :heavy_check_mark: | 
 name        | string   | :heavy_check_mark: |   
 description | string   |                    | 
-genre       | string   | :heavy_check_mark: |
+genres      | string   | :heavy_check_mark: |
 links       | string   |                    |
 logo        | attatc   |                    |
 members     | string   |                    |
 musicLabel  | string   |                    |
 createdAt   | dateTime |                    |
 updatedAt   | dateTime |                    |
+
 ### Permissions
 permission for              | guest | user    | moderator | admin
 --------------------------- | ----- | ------- | --------- | -----
