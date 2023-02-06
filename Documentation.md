@@ -77,7 +77,7 @@ boxOffice          | string   |                    |
 venueId            | uuid     |                    | venue (hasOne)
 alternativeAddress | string   |                    |
 creatorEmail       | string   |                    | user (hasOne)
-links              | string   |                    |
+eventLinks              | string   |                    |
 createdAt          | dateTime |                    |
 updatedAt          | dateTime |                    |
 
