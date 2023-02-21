@@ -85,12 +85,12 @@ updatedAt          | dateTime |                    |
 permission for              | guest | user    | moderator | admin
 --------------------------- | ----- | ------- | --------- | -----
 **Non-public event**        | | | |
-Create with Captcha procedure| ✅    | :x:    | :x:       | :x: 
-Create                      | :x:    | ✅     | :x:       | :x: 
-Update created event        |  ✅    | ✅     | :x:       | :x: 
+Create with Captcha procedure| ✅    |        |           |  
+Create                      | :x:    | ✅     | ✅         | ✅ 
+Update _created_ event      |  ✅    | ✅     | ✅         | ✅  
 Update/Publish              | :x:    | :x:    | ✅        | ✅
-Delete                      | :x:    | :x:   |   ✅       | ✅
-Delete created event        |  ✅    | ✅     | ✅         |✅
+Delete                      | :x:    | :x:    | ✅       | ✅
+Delete _created_ event      |  ✅    | ✅     | ✅         | ✅
 **public event**            | | | |
 read all                    | ✅     | ✅      | ✅        | ✅
 create                      | :x:    | :x:    | ✅        | ✅
