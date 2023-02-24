@@ -66,12 +66,12 @@ Delete         | :x:              | :x:              | :heavy_check_mark:| :heav
 value              | type     | required           | refers to 
 ------------------ | -------- | ------------------ | --------- 
 id                 | uuid     | :heavy_check_mark: | 
-title              | string   | :heavy_check_mark: |   
+title              | string   |                    |   
 description        | string   |                    | 
 headliner          | uuid     | :heavy_check_mark: | Artist (hasOne) 
 support            | uuid     |                    | Artist (manyToMany)?
 date               | dateTime | :heavy_check_mark: | 
-cover              | attatc   |                    |
+cover              | attatc   |                       |
 prePayment         | string   |                    |
 boxOffice          | string   |                    |
 venueId            | uuid     |                    | venue (hasOne)
